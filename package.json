@@ -21,7 +21,7 @@
   },
   "devDependencies": {
     "prettier": "^3.9.10",
-    "supabase": "^3.0.0",
+    "supabase": "^3.4.0",
     "turbo": "^2.11.11"
   }
 }
